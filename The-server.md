@@ -18,5 +18,5 @@ Data do be send to clients:
 3. ActiveTime{Area0{NextActive, BeforeActive, NowActive}, Area1{NextActive, BeforeActive, NowActive}, Area2{NextActive, BeforeActive, NowActive}, Area3{NextActive, BeforeActive, NowActive},}
 4. Tanks{Tank0:float}
 5. Humity{Area0{sensor0:float, sensor1:float, sensor2: float}, Area{sensor0:float, sensor1:float, sensor2: float}, Area2{sensor0:float, sensor1:float, sensor2: float}, Area3{sensor0:float, sensor1:float, sensor2: float}}
-6.  
+6. OtherSensors{Pressure, Flow} 
 
